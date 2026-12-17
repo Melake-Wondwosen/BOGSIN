@@ -669,7 +669,7 @@ body.default-breakpoint #site-header.vertical-header #site-header-inner > :not(.
   0% { opacity: 0; transform: translate3d(-100%, 0px, 0px); }
   100% { opacity: 1; transform: none; }
 }
-.elementor-1198 .elementor-element.elementor-element-f16a122:not(.elementor-motion-effects-element-type-background){background-image: url("../images/2024/01/website-background-scaled.jpg"); background-position: center center; background-repeat: no-repeat; background-size: cover;}
+.elementor-1198 .elementor-element.elementor-element-f16a122:not(.elementor-motion-effects-element-type-background){background-image: url("../images/bogsiin-hero-background.jpg"); background-position: center center; background-repeat: no-repeat; background-size: cover;}
 .elementor-1198 .elementor-element.elementor-element-f16a122 > .elementor-background-overlay{background-color: rgb(0, 0, 0); opacity: 0.4; transition: background 0.3s, border-radius 0.3s, opacity 0.3s;}
 .elementor-1198 .elementor-element.elementor-element-f16a122 > .elementor-container{min-height: 660px;}
 .elementor-1198 .elementor-element.elementor-element-f16a122{transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}
@@ -1589,12 +1589,12 @@ html :where(img[class*="wp-image-"]){height: auto; max-width: 100%;}
 .elementor-1393 .elementor-element.elementor-element-58877041{width: var(--container-widget-width,114.049%); max-width: 114.049%; --container-widget-width: 114.049%; --container-widget-flex-grow: 0;}
 .elementor-1393 .elementor-element.elementor-element-58877041.elementor-element{--flex-grow: 0; --flex-shrink: 0;}
 .elementor-1393 .elementor-element.elementor-element-215dda2 .gallery-item .gallery-caption{text-align: center;}
-.elementor .e-065f3fb{background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-065f3fb{background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-9cedfa6{flex-direction: row;}
 .elementor .e-9fa9628{flex-direction: column;}
-.elementor .e-9a89bb7-0551fc4{background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-9a89bb7-0551fc4{background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-b55e339{flex-direction: column;}
-.elementor .e-b105ae9-92ec6a7{background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-b105ae9-92ec6a7{background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-6e5f745{flex-direction: column;}
 .elementor .e-e2b8634{flex-direction: column;}
 .elementor-tab-title a{color: inherit;}
@@ -1850,31 +1850,31 @@ html :where(img[class*="wp-image-"]){height: auto; max-width: 100%;}
 .elementor .e-be8e64f{flex-direction: column;}
 .elementor .e-af3d7b9{width: 50%; flex-direction: column;}
 .elementor .e-2aedbca-bb86ce9{color: rgb(255, 255, 255); background-color: rgba(37, 33, 33, 0.38);}
-.elementor .e-34dfcad{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-34dfcad{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-934b2e3{flex-flow: wrap;}
 .elementor .e-87776d7-3e82ea2{width: 50%; flex-direction: column;}
 .elementor .e-5bbb194-33b1392{color: rgb(255, 255, 255); background-color: rgba(37, 33, 33, 0.38);}
-.elementor .e-89b38e2-06869bc{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-89b38e2-06869bc{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-0ab6e48-98bc778{color: rgb(255, 255, 255); background-color: rgba(7, 7, 7, 0.33);}
 .elementor .e-2b06e4a-5763080{width: 50%; flex-direction: column;}
 .elementor .e-2a33423-50fe441{display: flex; flex-flow: wrap;}
 .elementor .e-8270051-9a7caf7{width: 50%; flex-direction: column;}
 .elementor .e-9dc21db-b594cef{color: rgb(255, 255, 255); background-color: rgba(37, 33, 33, 0.38);}
-.elementor .e-cc40cb8-ab72eb7{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-cc40cb8-ab72eb7{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-11ac5a4-6f88d85{width: 50%; flex-direction: column;}
 .elementor .e-a9f9079-17dda52{color: rgb(255, 255, 255); background-color: rgba(7, 7, 7, 0.33);}
-.elementor .e-0f79a4e-e0bca27{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-0f79a4e-e0bca27{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-9832c87-2ab0d2b{flex-flow: wrap;}
 .elementor .e-602a71e-84ebfde{width: 50%; flex-direction: column;}
 .elementor .e-0ddc3cc-3f4ff6a{color: rgb(255, 255, 255); background-color: rgba(37, 33, 33, 0.38);}
-.elementor .e-0742fc6-eed3598{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-0742fc6-eed3598{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-932010d-d0c7a10{flex-flow: wrap;}
 .elementor .e-70dfb7f-2abf21b{width: 50%; flex-direction: column;}
 .elementor .e-2754160-4ce047b{color: rgb(255, 255, 255); background-color: rgba(37, 33, 33, 0.38);}
-.elementor .e-fad6074-1c08183{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-fad6074-1c08183{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-dafa7ce-4be5463{width: 50%; flex-direction: column;}
 .elementor .e-0a8313c-79e0eb6{color: rgb(255, 255, 255); background-color: rgba(7, 7, 7, 0.33);}
-.elementor .e-13aabd0-95feb71{width: 50%; background-image: url("https://healthyliferehab.com/wp-content/uploads/2026/10/Adobe-Express-14-17-37-online-video-cutter.com_.gif"); background-repeat: repeat; background-attachment: scroll; background-size: auto; background-position: 0% 0%; flex-direction: column;}
+.elementor .e-13aabd0-95feb71{width: 50%; background-image: url("../images/bogsiin-logo-square.png"); background-color: #ffffff; background-repeat: no-repeat; background-attachment: scroll; background-size: 70% auto; background-position: center center; flex-direction: column;}
 .elementor .e-eb4581d-387be04{flex-flow: wrap;}
 @media (max-width: 767px){.elementor .e-af3d7b9{width: 100%;}
 }
